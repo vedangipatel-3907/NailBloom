@@ -10,11 +10,6 @@ body {
     line-height: 1.6
 }
 
-body.dark {
-    background: #181318;
-    color: #f8edf2
-}
-
 a {
     text-decoration: none;
     color: inherit
@@ -38,11 +33,6 @@ img {
     background: #fffafbf2;
     backdrop-filter: blur(12px);
     border-bottom: 1px solid #f0dfe5
-}
-
-.dark .navbar {
-    background: #181318ee;
-    border-color: #3b2c35
 }
 
 .nav {
@@ -73,8 +63,7 @@ img {
     align-items: center
 }
 
-.links a,
-.theme {
+.links a {
     padding: 9px 11px;
     border-radius: 9px;
     color: #75636b;
@@ -85,12 +74,6 @@ img {
 .links a.active {
     background: #f8e1e8;
     color: #b7476c
-}
-
-.theme {
-    border: 0;
-    background: transparent;
-    cursor: pointer
 }
 
 .menu {
@@ -206,14 +189,6 @@ img {
     box-shadow: 0 12px 35px #7e53600c
 }
 
-.dark .card,
-.dark .form-card,
-.dark .booking-card,
-.dark .stat {
-    background: #211b20;
-    border-color: #40313a
-}
-
 .card h3 {
     margin: 8px 0
 }
@@ -245,6 +220,45 @@ img {
     border-radius: 18px
 }
 
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px
+}
+
+.review-card {
+    background: #fff;
+    border: 1px solid #eedfe4;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 12px 35px #7e53600c
+}
+
+.review-stars {
+    color: #f4b942;
+    letter-spacing: 2px;
+    font-size: 1.1rem;
+    margin-bottom: 12px
+}
+
+.review-card p {
+    color: #5f4a52;
+    margin: 0 0 18px
+}
+
+.reviewer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: #7c636d;
+    font-size: .9rem
+}
+
+.reviewer strong {
+    color: #2b2228
+}
+
 .feature {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -263,11 +277,6 @@ img {
     border-radius: 10px;
     margin: 0;
     border: 1px solid #eedfe4
-}
-
-.dark .checks p {
-    background: #211b20;
-    border-color: #40313a
 }
 
 .page-head {
@@ -297,12 +306,6 @@ img {
     border-radius: 9px;
     background: #fff;
     color: #2b2228
-}
-
-.dark .input {
-    background: #181318;
-    color: white;
-    border-color: #4a3942
 }
 
 .service-img {
@@ -431,11 +434,6 @@ img {
     border-radius: 12px
 }
 
-.dark .faq details {
-    background: #211b20;
-    border-color: #40313a
-}
-
 .auth {
     max-width: 440px;
     margin: 70px auto
@@ -510,9 +508,6 @@ img {
         padding: 15px
     }
 
-    .dark .links.open {
-        background: #181318
-    }
 
     .links.open a {
         display: block;
@@ -530,7 +525,8 @@ img {
     }
 
     .three,
-    .gallery-items {
+    .gallery-items,
+    .reviews-grid {
         grid-template-columns: 1fr 1fr
     }
 
@@ -548,6 +544,7 @@ img {
     .three,
     .gallery-items,
     .gallery-grid,
+    .reviews-grid,
     .form-grid {
         grid-template-columns: 1fr
     }

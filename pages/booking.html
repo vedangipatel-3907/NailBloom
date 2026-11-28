@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Book Appointment | NailBloom</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css?v=20261030">
 </head>
 
 <body data-page="booking">
@@ -48,8 +48,8 @@
         </section>
     </main>
     <div id="footer"></div>
-    <script src="../js/app.js"></script>
-    <script src="../js/data.js"></script>
+    <script src="../js/app.js?v=20261030"></script>
+    <script src="../js/data.js?v=20261030"></script>
     <script>const qs = new URLSearchParams(location.search); const sel = document.getElementById('service'); sel.innerHTML = '<option value="">Choose service</option>' + services.map(s => `<option value="${s.id}">${s.name} — ₹${s.price}</option>`).join(''); artist.innerHTML = artists.map(a => `<option>${a}</option>`).join(''); date.min = new Date().toISOString().split('T')[0]; if (qs.get('service')) sel.value = qs.get('service'); function update() { const s = services.find(x => x.id === sel.value); summary.innerHTML = s ? `<strong>${s.name}</strong><br>${s.time}<br><b>₹${s.price}</b>` : 'Select a service to see price.' } sel.onchange = update; update(); bookingForm.onsubmit = e => { e.preventDefault(); if (!bookingForm.checkValidity()) { bookingForm.reportValidity(); return } let list = getBookings(); const item = { id: Date.now(), name: name.value, phone: phone.value, email: email.value, service: sel.value, serviceName: services.find(x => x.id === sel.value).name, artist: artist.value, date: date.value, time: time.value, notes: notes.value, status: 'Confirmed' }; if (list.some(x => x.date === item.date && x.time === item.time && x.status === 'Confirmed')) { msg.innerHTML = '<p class="error">This time slot is already booked. Please choose another time.</p>'; return } list.push(item); saveBookings(list); msg.innerHTML = '<p class="success">Appointment confirmed! Check My Appointments for details.</p>'; toast('Appointment booked successfully'); bookingForm.reset(); update() };</script>
 </body>
 

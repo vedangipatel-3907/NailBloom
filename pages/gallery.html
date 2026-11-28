@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Gallery | NailBloom</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css?v=20261030">
 </head>
 
 <body data-page="gallery">
@@ -23,8 +23,8 @@
         </section>
     </main>
     <div id="footer"></div>
-    <script src="../js/app.js"></script>
-    <script>const pics = [['classic', 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=85'], ['art', 'https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=800&q=85'], ['gel', 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=85'], ['art', 'https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=800&q=85'],['classic', 'https://images.unsplash.com/photo-1619451334792-150fd785ee74?auto=format&fit=crop&w=800&q=85']]; function render(f = 'all') { gallery.innerHTML = pics.filter(x => f === 'all' || x[0] === f).map(x => `<img src="${x[1]}" alt="Nail design">`).join('') } document.addEventListener('DOMContentLoaded', () => render()); document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { document.querySelectorAll('[data-f]').forEach(x => x.classList.remove('active')); b.classList.add('active'); render(b.dataset.f) })</script>
+    <script src="../js/app.js?v=20261030"></script>
+    <script>const pics = [['classic', 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=85'], ['art', 'https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=800&q=85'], ['gel', 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=85'], ['art', 'https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=800&q=85'], ['classic', 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=85']]; function render(f = 'all') { gallery.innerHTML = pics.filter(x => f === 'all' || x[0] === f).map(x => `<img src="${x[1]}" alt="Nail design">`).join('') } document.addEventListener('DOMContentLoaded', () => render()); document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { document.querySelectorAll('[data-f]').forEach(x => x.classList.remove('active')); b.classList.add('active'); render(b.dataset.f) })</script>
 </body>
 
 </html>

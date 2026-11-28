@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Services | NailBloom</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css?v=20261030">
 </head>
 
 <body data-page="services">
@@ -26,8 +26,8 @@
         </section>
     </main>
     <div id="footer"></div>
-    <script src="../js/app.js"></script>
-    <script src="../js/data.js"></script>
+    <script src="../js/app.js?v=20261030"></script>
+    <script src="../js/data.js?v=20261030"></script>
     <script>function render() { let q = serviceSearch.value.toLowerCase(), p = priceFilter.value; servicesBox.innerHTML = services.filter(s => (!q || (s.name + ' ' + s.desc).toLowerCase().includes(q)) && (!p || s.price <= +p)).map(s => `<article class="card"><img class="service-img" src="${s.img}" alt="${s.name}"><span class="tag">${s.time}</span><h3>${s.name}</h3><p>${s.desc}</p><strong>₹${s.price}</strong><br><a class="btn pink" href="booking.html?service=${s.id}">Book This</a></article>`).join('') || '<div class="empty">No service found.</div>' } const servicesBox = document.getElementById('services'); document.addEventListener('DOMContentLoaded', render); serviceSearch.oninput = render; priceFilter.onchange = render;</script>
 </body>
 
